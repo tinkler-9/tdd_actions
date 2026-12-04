@@ -1,0 +1,17 @@
+[project]
+name = "actions-tdd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tatiana Iakovleva", email = "t.neckrasova@gmail.com" }
+]
+requires-python = ">=3.14.8"
+dependencies = []
+
+[project.scripts]
+actions-tdd = "actions_tdd:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
